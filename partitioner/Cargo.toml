@@ -1,0 +1,25 @@
+[package]
+name = "partitioner"
+version = "0.1.0"
+description = "A hypergraph implementation."
+build = "build.rs"
+edition = "2024"
+license = "LGPL-3.0"
+readme = "../README.md"
+homepage = "https://github.com/uulm-janbaudisch/hypergraph"
+repository = "https://github.com/uulm-janbaudisch/hypergraph.git"
+workspace = ".."
+
+[lib]
+crate-type = ["lib", "staticlib"]
+
+[features]
+cxx = ["dep:cxx", "dep:cxx-build"]
+
+[dependencies]
+cxx = { version = "1", optional = true }
+hypergraph = { workspace = true }
+nohash = "0.2"
+
+[build-dependencies]
+cxx-build = { version = "1", optional = true }

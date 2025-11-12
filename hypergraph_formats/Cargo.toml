@@ -1,0 +1,14 @@
+[package]
+name = "hypergraph_formats"
+version = "0.1.0"
+description = "An implementation of hypergraph file formats."
+edition = "2024"
+license = "LGPL-3.0"
+readme = "../README.md"
+homepage = "https://github.com/uulm-janbaudisch/hypergraph"
+repository = "https://github.com/uulm-janbaudisch/hypergraph.git"
+workspace = ".."
+
+[dependencies]
+hypergraph = { workspace = true }
+nom = "8"

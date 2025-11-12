@@ -1,0 +1,16 @@
+[package]
+name = "cnf2hgr"
+version = "0.1.0"
+description = "Converts a CNF into a hypergraph."
+edition = "2024"
+license = "LGPL-3.0"
+readme = "../README.md"
+homepage = "https://github.com/uulm-janbaudisch/hypergraph"
+repository = "https://github.com/uulm-janbaudisch/hypergraph.git"
+workspace = ".."
+
+[dependencies]
+clap = { workspace = true }
+dimacs = "0.2"
+hypergraph_formats = { workspace = true }
+mimalloc = { workspace = true }

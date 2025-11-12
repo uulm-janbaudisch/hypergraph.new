@@ -1,0 +1,21 @@
+[package]
+name = "partitioner_cli"
+version = "0.1.0"
+description = "A hypergraph partitioner."
+edition = "2024"
+license = "LGPL-3.0"
+readme = "../README.md"
+homepage = "https://github.com/uulm-janbaudisch/hypergraph"
+repository = "https://github.com/uulm-janbaudisch/hypergraph.git"
+workspace = ".."
+
+[[bin]]
+name = "partitioner"
+path = "src/main.rs"
+
+[dependencies]
+clap = { workspace = true }
+hypergraph = { workspace = true }
+hypergraph_formats = { workspace = true }
+mimalloc = { workspace = true }
+partitioner = { workspace = true }

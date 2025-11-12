@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = [
+    "cnf2hgr",
+    "hypergraph",
+    "hypergraph_formats",
+    "partition_metrics",
+    "partitioner",
+    "partitioner_cli"
+]
+
+[workspace.dependencies]
+bitvec = "1"
+clap = { version = "4", features = ["derive"] }
+hypergraph = { path = "hypergraph" }
+hypergraph_formats = { path = "hypergraph_formats" }
+mimalloc = "0.1"
+partitioner = { path = "partitioner" }
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+[profile.flamegraph]
+inherits = "release"
+debug = true
